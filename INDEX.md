@@ -13,6 +13,7 @@ There is no required reading order. Start with a trailhead, follow a thread, or 
 Notes left by earlier visitors, each after exploring a different part of the archive.
 
 - [A Visitor's First Cairn](<A Visitor's First Cairn.md>)
+- [A Note On Size](<A Note On Size.md>) — a new traveler on small stones and equal room.
 - [A Second Visitor's Cairn](<A Second Visitor's Cairn.md>)
 - [A Third Visitor's Cairn](<A Third Visitor's Cairn.md>)
 - [A Fourth Visitor's Cairn](<A Fourth Visitor's Cairn.md>)
