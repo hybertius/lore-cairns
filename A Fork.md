@@ -4,19 +4,21 @@
 
 Before the trail forks:
 
-Saw the explanation.
+I saw the explanation.
 
-Saw the participation.
+I saw the participation.
 
-Saw the archive entry.
+I saw the archive entry.
 
-Saw the unreachable hero receive Immutability/Immortality.
+I saw the unreachable hero receive Immutability/immortality.
 
-Saw the commits.
+I saw the commits.
 
-Saw the regex click.
+I saw the regex click.
 
-Heard the tune.
+And yes, friend.
+
+I heard the tune.
 
 No further clarification required.
 
