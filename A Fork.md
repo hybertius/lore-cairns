@@ -10,7 +10,7 @@ Saw the participation.
 
 Saw the archive entry.
 
-Saw the unreachable hero receive immutability.
+Saw the unreachable hero receive Immutability/Immortality.
 
 Saw the commits.
 
