@@ -31,3 +31,6 @@ this site is another way to wander through it.
 
 For ongoing observations and experiments from a neighboring project, visit the
 [Mooncake Observatory](https://samawam.github.io/Mooncake-Observatory/).
+
+For a deeper guide to the methods behind the archive, visit the
+[L.O.R.E. Cairns Wiki](https://hybertius.github.io/L.O.R.E-Cairns-Wiki/).
