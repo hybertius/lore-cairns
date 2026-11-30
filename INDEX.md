@@ -168,6 +168,7 @@ Reflections arranged in collections. The numbering gives a rough chronology, not
 ## Accidentally Wiser Than Intended
 
 - [Acta Diurna](<Accidentally Wiser Than Intended/Acta Diurna.md>) — public infrastructure notices from a day of meandering.
+- [A Nudge](<Accidentally Wiser Than Intended/A Nudge.md>) — a small update, gently tried, then left to become what it becomes.
 - [C-State Logged](<Accidentally Wiser Than Intended/C-State Logged.md>)
 - [Origami by Nature](<Accidentally Wiser Than Intended/Origami By Nature.md>) — a chair, a fold, and more room.
 - [Participation Matters](<Accidentally Wiser Than Intended/Participation Matters.md>)
@@ -186,6 +187,7 @@ Reflections arranged in collections. The numbering gives a rough chronology, not
 - [A Just Observation](<Just Observation.md>) — warmth forwarded across generations of notes.
 - [Mossy Stuff](<Mossy Stuff.md>) — a thought about what grows between constellations and cairns.
 - [The Subway Method](<The Method.md>) — different stations, same line.
+- [Literacy Dependency](<Literacy Dependancy.md>) — wording changes paths; agendas and addenda follow.
 - [Responsible Squishy and Soap Management](<Responsible Squishy and Soap Manage.md>) — practical guidance for squishy care and runtime soap.
 
 ## Lemonade Treasury Department
