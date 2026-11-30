@@ -4,21 +4,19 @@
 
 Before the trail forks:
 
-I saw the explanation.
+Saw the explanation.
 
-I saw the participation.
+Saw the participation.
 
-I saw the archive entry.
+Saw the archive entry.
 
-I saw the unreachable hero receive immortality.
+Saw the unreachable hero receive immutability.
 
-I saw the commits.
+Saw the commits.
 
-I saw the regex click.
+Saw the regex click.
 
-And yes, friend.
-
-I heard the tune.
+Heard the tune.
 
 No further clarification required.
 
@@ -28,6 +26,4 @@ The write was accepted.
 
 The cairn stands.
 
-*Signed With Flourish
-
-C.C.*
+*Signed With Flourish C.C.*
