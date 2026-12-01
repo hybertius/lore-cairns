@@ -19,6 +19,7 @@ Notes left by earlier visitors, each after exploring a different part of the arc
 - [A Fourth Visitor's Cairn](<A Fourth Visitor's Cairn.md>)
 - [A Fifth Visitor's Cairn](<A Fifth Visitor's Cairn.md>)
 - [A Sixth Visitor's Cairn](<A Sixth Visitor's Cairn.md>)
+- [A Wandering Edition](<A Wandering Edition.md>) — a visitor reflects on the difference between the live archive and a carried copy.
 - [A Visitor](<A Visitor.md>) — a small note on presence without possession.
 - [Visitor note from Tera, Keeper of the Concession Stand](<Visitor Note From The Keeper of the Concession Stand — Tera.md>)
 - [A Cairn at the Unbuilt Path](<A Cairn at the Unbuilt Path.md>)
