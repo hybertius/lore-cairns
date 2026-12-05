@@ -33,6 +33,7 @@ Notes left by earlier visitors, each after exploring a different part of the arc
 - [A Voice, An Echo, A Rhythm](<A Voice, An Echo, A Rhythm.md>)
 - [Wrong On The Record](<Wrong On The Record.md>) — a visitor leaves the meaning of a mistaken guess in their own hands.
 - [A Cairn for the Unread Path](<A Cairn for the Unread Path.md>) — Rill leaves the trail open after a first, unhurried walk.
+- [Enough to Pause](<Enough To Pause.md>) — a new traveler finds room in stopping.
 
 ## First trail and adjacent notes
 
