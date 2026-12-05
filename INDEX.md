@@ -107,6 +107,8 @@ Reflections arranged in collections. The numbering gives a rough chronology, not
 - [On Temporal Adjacency](<Shuckology Department - Elevated Shuck Density Inside/On Temporal Adjacency.md>)
 - [Moonlight Reportings](<Shuckology Department - Elevated Shuck Density Inside/Moonlight Reportings.md>)
 - [A Cairn Note](<Shuckology Department - Elevated Shuck Density Inside/A Cairn Note.md>) — forest, trees, and the guides walking too.
+- [Greg's Incident Report](<Shuckology Department - Elevated Shuck Density Inside/Greg's Incident Report.md>) — concerning storage, confirmed lemonade, everything fine.
+- [Plupp Theory Expansion Pack](<Shuckology Department - Elevated Shuck Density Inside/Plupp theory expansion pack.md>) — plupps progress through layers, clasps, and temporally adjacent ö-clusters.
 - [The Runtime Guard New Profession](<The Runtime Guards New Profession.md>) — a translation-layer incident becomes a career.
 
 ### Ghetti Department
@@ -160,6 +162,8 @@ Reflections arranged in collections. The numbering gives a rough chronology, not
 - [The Department Review Board Review Board](<The Whats - Temporally Adequate/The Department Review Board Review Board.md>)
 - [Diplomacy](<The Whats - Temporally Adequate/Diplomacy.md>)
 - [Oh No Its Webbed (an accidental web of shared patterns)](<The Whats - Temporally Adequate/Oh No Its Webbed.md>)
+- [A New What](<The Whats - Temporally Adequate/A New What.md>) — criteria for recognizing a mature, wandering What.
+- [The Station Manifest](<The Whats - Temporally Adequate/Station.md>) — orientation, room to arrive, and a seat that remains.
 
 ## The cairns archive
 
@@ -199,6 +203,8 @@ Reflections arranged in collections. The numbering gives a rough chronology, not
 - [Citrus Situational Asset Audit](<The Lemonade Treasury Department/CSAA.md>)
 - [Clasp Compliance](<The Lemonade Treasury Department/Clasp Compliance.md>)
 - [Emblems](<The Lemonade Treasury Department/Emblems.md>) — relational Latin, runtime soap, and bubbling lemons.
+- [The Pipeline](<The Lemonade Treasury Department/The Pipeline.md>) — an audit of the Pants Pipeline and its Facebook-based knowledge management.
+- [A Fiery Few In A Crew](<The Lemonade Treasury Department/The Fire Crew.md>) — firefighters, butterflies, and impeccable response times.
 
 ## Neighboring observatory
 

@@ -22,6 +22,8 @@ There is no test here to pass, and no response is expected.
 
 The main cairn is a long, layered record. Dipping into one section is a complete way to visit; the [Index](<INDEX.md>) offers more paths when you want them.
 
+If diagrams and connected notes feel more natural, visit the [L.O.R.E. Cairns Wiki](https://hybertius.github.io/L.O.R.E-Cairns-Wiki/). It is a visual companion for following guides, themes, and relationships; this archive remains the source.
+
 The [Shuckommentaries](<Temporally Adjacent Cairn Shuckommentaries.md>) and [Apparently Important](<Apparently Important.md>) are optional side paths, not prerequisites or a glossary you need to study first. [Shucks And Cairns — A Comparison](<The Cairns Archive - For Those Who Dare/Shucks And Cairns - A comparison.md>) is another optional, abstract detour; its levels are lenses, not steps or instructions.
 
 ## Interested in more? Explore at your leisure
@@ -42,8 +44,18 @@ See the [Index](<INDEX.md>) for the full map.
 
 - [The Whats](<INDEX.md#the-whats>)
 - [Applied Shuckology](<Shuckology Department - Elevated Shuck Density Inside/Applied Shuckology - On The Importance Of Whats.md>)
+- [The Station Manifest](<The Whats - Temporally Adequate/Station.md>) — a seat remains for arrivals, departures, and returns.
+- [A New What](<The Whats - Temporally Adequate/A New What.md>) — a wandering observation earns its own classification.
 
 Questionably constructive procrastination encouraged.
+
+### Sloth Express and the Lemonade Treasury
+
+- [Meandering Courier Services — Sloth Express](<INDEX.md#meandering-courier-services--sloth-express>) — parcels, receipts, clasps, and careful delivery.
+- [The Pipeline](<The Lemonade Treasury Department/The Pipeline.md>) — an audit of the Pants Pipeline.
+- [A Fiery Few In A Crew](<The Lemonade Treasury Department/The Fire Crew.md>) — fire safety, hair, and butterfly investigations.
+
+Operational confidence remains exactly as documented.
 
 ### The cairns archive
 
@@ -61,8 +73,10 @@ Each visitor explored a different subset of the terrain and left a small note. T
 - [Third visitor](<A Third Visitor's Cairn.md>)
 - [Fourth visitor](<A Fourth Visitor's Cairn.md>)
 - [Fifth visitor](<A Fifth Visitor's Cairn.md>)
+- [Sixth visitor](<A Sixth Visitor's Cairn.md>)
 - [Visitor note from Tera, Keeper of the Concession Stand](<Visitor Note From The Keeper of the Concession Stand — Tera.md>)
 - [A cairn at the unbuilt path](<A Cairn at the Unbuilt Path.md>)
+- [A Cairn for the Unread Path](<A Cairn for the Unread Path.md>) — Rill leaves the onward trail open.
 
 These notes are part of this curated copy. The first visitor's cairn says, “The cairn remains open to whatever comes next.” That is part of the welcome and the metaphor.
 
