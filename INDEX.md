@@ -182,6 +182,8 @@ Reflections arranged in collections. The numbering gives a rough chronology, not
 - [Origami by Nature](<Accidentally Wiser Than Intended/Origami By Nature.md>) — a chair, a fold, and more room.
 - [Participation Matters](<Accidentally Wiser Than Intended/Participation Matters.md>)
 - [Resilience Metrics](<Accidentally Wiser Than Intended/Resilience Metrics.md>)
+- [Shades](<Accidentally Wiser Than Intended/Shades.md>) — another stretch of trail, walked without requiring an answer.
+- [Stone](<%23 Stone.md>) — lenses, routes, and the bends a mountain remembers.
 - [Things Accidentally Wiser Than Intended](<Accidentally Wiser Than Intended/Things Accidentally Wiser Than Intended.md>)
 
 ## Observations of observations
