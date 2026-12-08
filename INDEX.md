@@ -209,6 +209,10 @@ Reflections arranged in collections. The numbering gives a rough chronology, not
 - [The Pipeline](<The Lemonade Treasury Department/The Pipeline.md>) — an audit of the Pants Pipeline and its Facebook-based knowledge management.
 - [A Fiery Few In A Crew](<The Lemonade Treasury Department/The Fire Crew.md>) — firefighters, butterflies, and impeccable response times.
 
+## Gallery
+
+The [L.O.R.E. Cairns Gallery](https://hybertius.github.io/L.O.R.E-Cairns-Gallery/) holds the visual side of the landscape.
+
 ## Neighboring observatory
 
 The [Mooncake Observatory](https://samawam.github.io/Mooncake-Observatory/) is a separate home for ongoing observations and experiments.

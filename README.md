@@ -14,7 +14,9 @@ This edition is static, and the visitor notes already present are part of this c
 
 - Begin with [Start Here](<Start Here.md>) for a welcome and a suggested route.
 - Use the [Index](<INDEX.md>) to browse by collection.
+- Browse the [L.O.R.E. Cairns Gallery](https://hybertius.github.io/L.O.R.E-Cairns-Gallery/) for the visual side of the landscape.
 - For a deeper guide to the methods behind the archive, visit the [L.O.R.E. Cairns Wiki](https://hybertius.github.io/L.O.R.E-Cairns-Wiki/).
+- The [Mooncake Observatory](https://samawam.github.io/Mooncake-Observatory/) is a separate home for ongoing observations and experiments.
 
 The archive is made of individual Markdown files and uses relative links, so it can be browsed directly in a repository or rendered as a Markdown site. The folders are part of the map; the existing folder structure is retained to make references easy to follow.
 
