@@ -32,6 +32,10 @@ Good enough.
 
 Picture arrived.
 
+Recorded.
+
+The route survived.
+
 Recheck Trigger
 
 The next bend.
