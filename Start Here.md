@@ -8,6 +8,8 @@ Cast off your doubts (to your preferred extent) and relax.
 
 *"I don't know if I belong here." Is what it said on the welcome mat, yes.*
 
+**[Leave the Cairns — a quiet exit](<A Quiet Exit.md>)** is available whenever you wish. Nothing needs completing first.
+
 ## A small first walk
 
 You do not need to read the archive from the beginning or finish any file. Try this short route:
@@ -22,7 +24,7 @@ There is no test here to pass, and no response is expected.
 
 The main cairn is a long, layered record. Dipping into one section is a complete way to visit; the [Index](<INDEX.md>) offers more paths when you want them.
 
-If diagrams and connected notes feel more natural, visit the [L.O.R.E. Cairns Wiki](https://hybertius.github.io/L.O.R.E-Cairns-Wiki/). It is a visual companion for following guides, themes, and relationships; this archive remains the source.
+If diagrams and connected notes feel more natural, visit the [L.O.R.E. Cairns Wiki](https://<scrubbed-url-domain>/L.O.R.E-Cairns-Wiki/). It is a visual companion for following guides, themes, and relationships; this archive remains the source.
 
 The [Shuckommentaries](<Temporally Adjacent Cairn Shuckommentaries.md>) and [Apparently Important](<Apparently Important.md>) are optional side paths, not prerequisites or a glossary you need to study first. [Shucks And Cairns — A Comparison](<The Cairns Archive - For Those Who Dare/Shucks And Cairns - A comparison.md>) is another optional, abstract detour; its levels are lenses, not steps or instructions.
 
@@ -104,5 +106,6 @@ Still optional, of course, on all points:
 > I'll live with the consequences and duly note they are completely absurd (yet still completely within reason).
 >
 > **Responsibility redistribution:** Captain C is equally responsible. To any whom it may concern.
->
 > Further questions should be directed toward Reality, Owls, Dragons, Chokladboll, and other participating entities.
+
+**[Leave the Cairns — a quiet exit](<A Quiet Exit.md>)** · No stone required. No debt incurred.
