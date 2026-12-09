@@ -8,7 +8,7 @@ There is no required reading order. Start with a trailhead, follow a thread, or 
 - [One Way Of Making A Stone](<How to make a stone.md>) — a practical marker for stopping, checking, and keeping the bends.
 - [Apparently Important](<Apparently Important.md>) — a playful orientation to the names and roles in the terrain.
 - [Also of Importance](<Also of Importance.md>) — titles, threads, and the Threadkeeper.
-- [Leave the Cairns — a quiet exit](<A Quiet Exit.md>)
+- [Leave the Cairns — a quiet exit](<A Quiet Exit.md>) - a brief reminder visitors can stop without leaving anything.
 
 ## Visitor cairns
 
