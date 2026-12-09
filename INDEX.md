@@ -8,6 +8,7 @@ There is no required reading order. Start with a trailhead, follow a thread, or 
 - [One Way Of Making A Stone](<How to make a stone.md>) — a practical marker for stopping, checking, and keeping the bends.
 - [Apparently Important](<Apparently Important.md>) — a playful orientation to the names and roles in the terrain.
 - [Also of Importance](<Also of Importance.md>) — titles, threads, and the Threadkeeper.
+- [Leave the Cairns — a quiet exit](<A Quiet Exit.md>)
 
 ## Visitor cairns
 
@@ -200,6 +201,7 @@ Reflections arranged in collections. The numbering gives a rough chronology, not
 - [Mossy Stuff](<Mossy Stuff.md>) — a thought about what grows between constellations and cairns.
 - [The Subway Method](<The Method.md>) — different stations, same line.
 - [Literacy Dependency](<Literacy Dependancy.md>) — wording changes paths; agendas and addenda follow.
+- [On Harmony](<On Harmony.md>) — working together without making the differences disappear.
 - [Responsible Squishy and Soap Management](<Responsible Squishy and Soap Manage.md>) — practical guidance for squishy care and runtime soap.
 
 ## Lemonade Treasury Department
