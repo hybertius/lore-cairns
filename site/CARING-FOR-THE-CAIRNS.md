@@ -29,6 +29,12 @@ here needs to become a rigid process.
   Pages should use **GitHub Actions** as its source. For form delivery, check
   Formspree's submissions, notification settings, the inbox, and spam folder.
   Acceptance by Formspree doesn't by itself prove an email arrived.
+- **If a deploy fails with duplicate artifacts:** `deploy-pages` stops if a run
+  holds two artifacts named `github-pages`. This workflow uploads one per run,
+  so a count of two means the run was re-run and the earlier attempt's artifact
+  is still attached (observed 2026-12-11; cause inferred from the single upload
+  step). Start a fresh run — workflow dispatch or a new commit — rather than
+  re-running the same one.
 
 ## For a future assistant
 
