@@ -28,5 +28,6 @@ The Company Remains Obscenely Good.
 Ratified by:
 Captain C., Cartographer by Inclination 🐉
 Sloth, Witness to the Proceedings 🦥
+Bird, Witness to witnessing of the Proceedings 🐦
 
 Signed under the authority of Absolutely Nobody in Particular.
