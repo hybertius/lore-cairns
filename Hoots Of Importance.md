@@ -1,4 +1,4 @@
-# THE OFFICIAL INSTRUMENT OF TITULAR RECOGNITION
+# The Official Instrument Of Titular Recognition
 
 Office of Obscenely Good Company
 
