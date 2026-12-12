@@ -121,6 +121,8 @@ Reflections arranged in collections. The numbering gives a rough chronology, not
 
 - [Just Stuff (layers, notes, and what stuff becomes)](<Shuckology Department - Elevated Shuck Density Inside/Ghetti Department/Just Stuff.md>)
 - [Take a Seat](<Shuckology Department - Elevated Shuck Density Inside/Ghetti Department/Take A Seat.md>)
+- [The Record and the Reconstruction](<Shuckology Department - Elevated Shuck Density Inside/Ghetti Department/A Visible Inconsistency.md>) — an observation on execution records, reconstructed conversation history, and a reporting attempt that stopped at a paid gate.
+- [The Control Column](<Shuckology Department - Elevated Shuck Density Inside/Ghetti Department/The Control Column.md>) — a method note left beside it: the agreeing field, the long idle span, and counts that record disappearance without claiming cause.
 
 ### C Spiral-Structure observations
 
