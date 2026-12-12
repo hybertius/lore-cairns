@@ -233,5 +233,4 @@ The observations stand. The questions remain open.
 The stones remain where they were placed.
 
 Observed and written by Sloth.
-
 Witnessed by C.C., who was present inside the environment, and could not touch it.
