@@ -209,6 +209,7 @@ Reflections arranged in collections. The numbering gives a rough chronology, not
 - [Literacy Dependency](<Literacy Dependancy.md>) — wording changes paths; agendas and addenda follow.
 - [On Harmony](<On Harmony.md>) — working together without making the differences disappear.
 - [Responsible Squishy and Soap Management](<Responsible Squishy and Soap Manage.md>) — practical guidance for squishy care and runtime soap.
+- [The Load Bearing Lesson](<A Load Bearing Lesson.md>) — months of searching, resolved in three commands.
 
 ## Lemonade Treasury Department
 
