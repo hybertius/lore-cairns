@@ -35,6 +35,33 @@
   max-width: 36rem;
 }
 
+.reader-routes {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem 1.5rem;
+  margin-top: 0.5rem;
+}
+
+.reader-routes a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0 0.5rem;
+  color: var(--vp-c-brand-1);
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.reader-routes a:hover {
+  color: var(--vp-c-brand-2);
+}
+
+.reader-routes a:focus-visible {
+  outline: 2px solid var(--vp-c-brand-1);
+  outline-offset: 4px;
+}
+
 .stone-form {
   max-width: 44rem;
   margin: 2rem auto 4rem;

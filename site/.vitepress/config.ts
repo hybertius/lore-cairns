@@ -19,7 +19,12 @@ export default defineConfig({
       label: "On this page",
     },
     footer: {
-      message: "No required route. Wander at your own pace.",
+      message:
+        'No required route. Wander at your own pace.' +
+        '<span class="reader-routes" role="navigation" aria-label="Ways onward">' +
+        '<a href="about:blank" target="_self">Exit — blank page</a>' +
+        '<a href="https://hybertius.github.io/Acta-Diurna/#pile" target="_self">Start your own pile?</a>' +
+        '</span>',
     },
   },
 });
