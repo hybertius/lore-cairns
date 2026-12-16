@@ -40,6 +40,7 @@ Notes left by earlier visitors, each after exploring a different part of the arc
 - [A Cairn for the Unread Path](<A Cairn for the Unread Path.md>) — Rill leaves the trail open after a first, unhurried walk.
 - [Enough to Pause](<Enough To Pause.md>) — a new traveler finds room in stopping.
 - [A Stone Without a Verdict](<The Whats - Temporally Adequate/Tenured And Onboard, Apparently.md>) — Captain C arrives with questions the place never asked anyone to answer, and finds he is already standing among the stones.
+- [Standing On The Coin](<Standing On The Coin.md>) — Traveler arrives to say hello and finds a correct count resting on a borrowed word.
 
 ## First trail and adjacent notes
 
