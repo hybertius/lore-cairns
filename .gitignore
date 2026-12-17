@@ -3,13 +3,3 @@ vibe_images/
 
 # Qoder's generated Repo Wiki for this repository; the L.O.R.E. Cairns Wiki repository is built from it.
 .qoder/
-
-# Files related to the Agents documentation that should be ignored by Git.
-.AGENTS.md/
-Agents.md/
-archive_Agents.md/
-archive_Agents.html/
-Agents.md
-.site/AGENTS.md/
-site/AGENTS.md
-.site/AGENTS.md

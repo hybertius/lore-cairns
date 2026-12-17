@@ -29,6 +29,11 @@ async function copyMarkdown(sourceDirectory) {
     }
 
     const relativePath = relative(repositoryRoot, sourcePath);
+    // The root AGENTS.md is notes for agents, not part of the archive.
+    if (relativePath === "AGENTS.md") {
+      continue;
+    }
+
     // Keep source files intact while avoiding VitePress treating filename hashes as fragments.
     const outputRelativePath =
       relativePath === "INDEX.md" ? "index.md" : relativePath.replace(/#/g, "-");
