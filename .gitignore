@@ -1,2 +1,5 @@
 # Local working folder for pictures; the published copies live in the gallery repository.
 vibe_images/
+
+# Qoder's generated Repo Wiki for this repository; the L.O.R.E. Cairns Wiki repository is built from it.
+.qoder/
