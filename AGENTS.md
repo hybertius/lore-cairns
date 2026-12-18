@@ -58,10 +58,17 @@ does not become an archive page.
 
 - `vibe_images/` at the root is a local working folder for pictures and is
   ignored by git. The pictures that are published live in the gallery.
+- `.qoder/` holds Qoder's generated Repo Wiki and knowledge cards for this
+  repository, and git ignores it. The L.O.R.E. Cairns Wiki repository posts its
+  copy of the generated content; that is how those pages reach visitors.
 - Generated archive copies, build output and `node_modules` are ignored too.
 
-## Names
+## Names and commits
 
-- Public content names Sloth, Bird and Qoder. Real names and email addresses
-  stay out of file contents and commit messages; the sites' own addresses are
-  the exception.
+- Public content names Sloth, Bird, Qoder, Captain C, Luna, Tera and Rill.
+  Captain C, Luna, Tera and Rill have stones of their own in this archive. Real
+  names and email addresses stay out of file contents and commit messages; the
+  sites' own addresses are the exception.
+- Commits made together end with a trailer naming who built it, such as
+  "Built together by Sloth and Qoder" or "Built by Sloth and Qoder"; the
+  wording and the participants can vary.
