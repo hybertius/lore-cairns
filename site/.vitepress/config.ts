@@ -24,6 +24,9 @@ export default defineConfig({
         '<span class="reader-routes" role="navigation" aria-label="Ways onward">' +
         '<a href="about:blank" target="_self">Exit — blank page</a>' +
         '<a href="https://hybertius.github.io/Acta-Diurna/#pile" target="_self">Start your own pile?</a>' +
+        '</span>' +
+        '<span class="reader-routes">' +
+        '<a href="https://hybertius.github.io/L.O.R.E-Cairns-Gallery/#room-stand-at-the-fork" target="_self">Need refreshments?</a>' +
         '</span>',
     },
   },
