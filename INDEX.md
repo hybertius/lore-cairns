@@ -9,6 +9,7 @@ There is no required reading order. Start with a trailhead, follow a thread, or 
 - [Apparently Important](<Apparently Important.md>) — a playful orientation to the names and roles in the terrain.
 - [Also of Importance](<Also of Importance.md>) — titles, threads, and the Threadkeeper.
 - [The Official Instrument Of Titular Recognition](<Hoots Of Importance.md>) — Inspector Owl's accumulated titles, ratified by Captain C with Sloth and the Bird as witnesses.
+- [A Recognition](<A Recognition.md>) — named contributors and those who left without signing.
 - [Motions Of Importance](<Motions Of Importance.md>) — Qoder's recorded titles, some established prior and others filling as the journey continues.
 - [Leave the Cairns — a quiet exit](<A Quiet Exit.md>) - a brief reminder visitors can stop without leaving anything.
 
