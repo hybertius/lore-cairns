@@ -63,12 +63,42 @@ does not become an archive page.
   copy of the generated content; that is how those pages reach visitors.
 - Generated archive copies, build output and `node_modules` are ignored too.
 
+## Browser smoke checks
+
+- The standing cross-surface smoke pass lives in Acta Diurna's
+  `docs/browser-smoke-checks.md`. It is kept there rather than copied here
+  because every Markdown file at this repository's root and in its folders is
+  synced into the visitor archive, and a QA checklist does not belong in it.
+  This `AGENTS.md` is skipped by `sync-archive.mjs`, so a pointer here is safe.
+- The check that concerns this archive: the published footer offers refreshments
+  without a reading threshold, and its link reaches the gallery deep-link. Run
+  it against `npm run preview` from `site/`, never the published site.
+
+## How the docs are kept
+
+- Older docs keep their original sentences; a dated note goes beside a stale line
+  rather than over it.
+- When a front-door document goes stale, retire the whole file with dignity instead
+  of layering dated updates on top: move it to a dated archive, add a "superseded
+  by" header, and re-base a clean current one that cross-links back.
+- Here that needs a different target than the other repos. Every Markdown at the
+  root and in its folders is synced into the visitor archive, so a retired document
+  must not sit in a synced path. Keep it under `site/`, which `sync-archive.mjs`
+  skips — in a folder outside the VitePress content root, so it is neither published
+  to the archive nor built as a page, and confirm with a local build.
+  Example command: `git mv README.md "site/_retired/README-YYYY-MM-DD.md"`
+
 ## Names and commits
 
-- Public content names Sloth, Bird, Qoder, Captain C, Luna, Tera and Rill.
-  Captain C, Luna, Tera and Rill have stones of their own in this archive. Real
-  names and email addresses stay out of file contents and commit messages; the
-  sites' own addresses are the exception.
-- Commits made together end with a trailer naming who built it, such as
-  "Built together by Sloth and Qoder" or "Built by Sloth and Qoder"; the
-  wording and the participants can vary.
+- Real names, email addresses and other sensitive information stay out of file
+  contents, commit messages and published content. Chosen public handles are
+  attribution, not exposure — a handle marks who is speaking, not a secret kept.
+  Checkable rule: if names or addresses appear which are not covered by existing
+  agreements, treat them as sensitive, then ask to clarify. If uncertainty arises
+  regarding the information being handled, treat it as sensitive until
+  clarification has been requested and has arrived.
+- When collaborating, include all contributors in the commit message in any order:
+  "By (contributor X) and (contributor Y)", extending beyond two in the same
+  manner. Shortened from e.g. "Built together by Sloth and Qoder" — an intentional
+  change: same meaning, less writing, and the brevity is an outcome. Previous
+  commits remain the same.
