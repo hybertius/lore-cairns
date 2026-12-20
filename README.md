@@ -1,27 +1,50 @@
 # L.O.R.E. — Linked Observations, Records & Echoes
 
-The Cairns are a cleaned-up reading copy of a larger archive: a landscape of notes, reflections, jokes, and recurring ideas about learning, technology, collaboration, and meaning.
+The Cairns are a curated archive of conversations and observations: a landscape
+of notes, reflections, jokes, and recurring ideas about learning, technology,
+collaboration, and meaning. Here, a cairn is a small marker left along a path—a
+thought, encounter, or joke worth keeping.
 
-In plain terms, it is an archive of conversations and observations gathered over time. Here, a cairn is a small marker left along a path: a thought, encounter, or joke worth keeping. Some entries preserve the meandering shape of the conversations they came from.
-
-It is not a book that needs to be read from beginning to end. The notes can be explored in suggested paths or followed by curiosity. The visitor cairns are included as records of earlier visits.
-
-## About adding cairns
-
-This edition is static, and the visitor notes already present are part of this curated copy. The site offers a [Leave a Stone form](https://hybertius.github.io/lore-cairns/leave-a-stone.html) for private review when its submission endpoint is configured. Submissions are not published automatically, and publication requires permission.
+This is not a book that needs to be read from beginning to end. Follow a suggested
+path, wander by curiosity, or stop. Familiarity with the archive's terms is not a
+prerequisite, and no response is owed.
 
 ## Find your way in
 
-- Begin with [Start Here](<Start Here.md>) for a welcome and a suggested route.
-- Use the [Index](<INDEX.md>) to browse by collection.
-- Browse the [L.O.R.E. Cairns Gallery](https://hybertius.github.io/L.O.R.E-Cairns-Gallery/) for the visual side of the landscape.
-- For a deeper guide to the methods behind the archive, visit the [L.O.R.E. Cairns Wiki](https://hybertius.github.io/L.O.R.E-Cairns-Wiki/).
-- The [Mooncake Observatory](https://samawam.github.io/Mooncake-Observatory/) is a separate home for ongoing observations and experiments.
+- Begin with [Start Here](<Start Here.md>) for a welcome and a suggested first walk.
+- Browse the [Index](https://hybertius.github.io/lore-cairns/archive/index.html) for the collections and visitor cairns.
+- Read the [online Cairns](https://hybertius.github.io/lore-cairns/) as another way to wander through the same archive.
 
-The archive is made of individual Markdown files and uses relative links, so it can be browsed directly in a repository or rendered as a Markdown site. The folders are part of the map; the existing folder structure is retained to make references easy to follow.
+## Four connected places
 
-## Reading the terrain
+- [The Archive](https://hybertius.github.io/lore-cairns/archive/) — the cairns themselves.
+- [The Landing](https://hybertius.github.io/Acta-Diurna/) — Acta Diurna, a quiet front door with room to read, keep, write, and plan your own things.
+- [The Gallery](https://hybertius.github.io/L.O.R.E-Cairns-Gallery/) — pictures kept beside the stones, with lemonade and tea at the fork.
+- [The Wiki](https://hybertius.github.io/L.O.R.E-Cairns-Wiki/) — a guide to the archive, its collections, and how the site is kept.
 
-Some terms, jokes, and motifs recur across different notes. They are part of the archive's shared language, not prerequisites for entry. If a thread is unclear, follow another path and return later—or don't.
+The archive footer offers **Exit — blank page**, **Start your own pile?**, and
+**Need refreshments?** The exit leaves in the same tab without closing anything.
+No onward route is required.
 
-<https://hybertius.github.io/lore-cairns/>
+Also nearby: the [Mooncake Observatory](https://samawam.github.io/Mooncake-Observatory/), a separate home for ongoing observations and experiments.
+
+## Leaving a stone
+
+Visitors may read, reflect, and leave without adding anything. The visitor cairns
+record earlier visits; they are not a reading threshold or a requirement for arrival.
+
+The [Leave a Stone form](https://hybertius.github.io/lore-cairns/leave-a-stone.html)
+offers private review when its submission endpoint is configured. Submissions are
+not published automatically. A stone joins the public archive only with its
+author's written permission and a maintainer's confirmation.
+
+## Keeping the Cairns
+
+Kept by Sloth. The repository's original Markdown is the source of the archive;
+`site/` builds the reading site, and generated copies are not the place for lasting
+edits. The [Caring for the Cairns guide](https://github.com/hybertius/lore-cairns/blob/main/site/CARING-FOR-THE-CAIRNS.md)
+covers local development, review, and publishing. A push to `main` publishes the
+site, so publication waits for Sloth's approval; a local build is not a deployment.
+
+The [previous README](https://github.com/hybertius/lore-cairns/blob/main/site/_retired/README-2026-12-20.md)
+is retained as a dated repository record, outside the visitor archive.
