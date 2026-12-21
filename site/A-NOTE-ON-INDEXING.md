@@ -27,6 +27,24 @@ Point at the real path, relative to `INDEX.md`, in angle brackets:
 - [The Stone's Heading](<Some Folder/The File Name.md>) — a short clause.
 ```
 
+## Dated note, 21 December 2026 — the same markup, two arrivals
+
+Observed while checking the README's links after a push. A relative link such as
+`[Start Here](<Start Here.md>)` lands somewhere different depending on where it
+is read. Inside the published site VitePress rewrites it to a route
+(`/lore-cairns/archive/Start%20Here.html`); GitHub renders the same markup as a
+link to the repository file. Neither behaviour is broken, and the difference is
+a property of the two renderers rather than of the archive.
+
+So a link meant to be clicked from outside the site — a front door, say — tends
+to carry the published address instead, as the README's opening line now does.
+The archive's own pages keep their source-relative links, since those readers
+arrive inside the site already.
+
+The reason for writing it down: the split is easy to mistake for a dead link,
+and it isn't one. It also isn't well documented out in the open, so each reader
+tends to rediscover it from a file view or a 404.
+
 ## The one-line description
 
 One clause after an em dash, in the archive's plain voice. Say what the stone

@@ -32,6 +32,10 @@ does not become an archive page.
 - The base path is `/lore-cairns/` and URLs end in `.html`. Site pages link
   with routes such as `/archive/Start%20Here.html`; archive Markdown uses
   source-relative links, which work both in the repository and on the site.
+  - *(Dated note, 2026-12-21: "in the repository" arrives as a GitHub file view
+    rather than the published page, because VitePress rewrites a relative link
+    into a route only inside the site. Neither arrival is broken. The split is
+    described in `site/A-NOTE-ON-indexING.md`.)*
 - From `site/`: `npm ci`, `npm run dev`, `npm run typecheck`, `npm run build`
   (sync, type-check and build) and `npm run preview`. There are no tests or
   linters; the build is the full check. In Windows PowerShell, `npm.cmd` works
