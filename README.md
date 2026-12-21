@@ -9,6 +9,8 @@ This is not a book that needs to be read from beginning to end. Follow a suggest
 path, wander by curiosity, or stop. Familiarity with the archive's terms is not a
 prerequisite, and no response is owed.
 
+The Cairns are published at [hybertius.github.io/lore-cairns](https://hybertius.github.io/lore-cairns/).
+
 ## Find your way in
 
 - Begin with [Start Here](<Start Here.md>) for a welcome and a suggested first walk.
