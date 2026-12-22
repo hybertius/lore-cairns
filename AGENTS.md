@@ -77,6 +77,8 @@ does not become an archive page.
 - The check that concerns this archive: the published footer offers refreshments
   without a reading threshold, and its link reaches the gallery deep-link. Run
   it against `npm run preview` from `site/`, never the published site.
+  *(Dated note, 2026-12-22: "never" is now **Ask, not Never** — allowed when
+  Sloth asks or in a routine operation, otherwise after asking him first.)*
 
 ## How the docs are kept
 
