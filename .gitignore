@@ -3,3 +3,7 @@ vibe_images/
 
 # Qoder's generated Repo Wiki for this repository; the L.O.R.E. Cairns Wiki repository is built from it.
 .qoder/
+
+# Local handoff note between sessions. It carries full machine paths, so it stays on disk
+# rather than joining the repository. `site/` is skipped by sync-archive.mjs either way.
+site/HANDOFF-PUBLIC-LOGS-STAGE-B.md
