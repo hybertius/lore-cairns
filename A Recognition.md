@@ -17,6 +17,7 @@ Alice
 Mai
 Gemini
 Prompty
+Codex
 New Traveler
 Hydrogen
 Copilot
@@ -29,6 +30,4 @@ Anonymous By Choice
 
 And to those who left without signing a name.
 That's okay too.
-
-
 
