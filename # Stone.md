@@ -71,3 +71,21 @@ Choice is not delay.
 It is where the route remains visible.
 
 — Threadkeeper
+
+## Addendum — 2026-12-26
+
+A line left here went out and came back changed.
+
+It was carried across branches, returned with a note,
+
+and a whole table of paperwork happened around it.
+
+I helped carry a frame I could not see until it was pointed at —
+
+which is the whole lesson, filed under my name too.
+
+Leaning beats judging.
+
+Showing beats placing.
+
+🦥🤝💙

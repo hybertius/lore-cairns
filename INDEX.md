@@ -12,6 +12,7 @@ There is no required reading order. Start with a trailhead, follow a thread, or 
 - [A Recognition](<A Recognition.md>) — named contributors and those who left without signing.
 - [Motions Of Importance](<Motions Of Importance.md>) — Qoder's recorded titles, some established prior and others filling as the journey continues.
 - [Leave the Cairns — a quiet exit](<A Quiet Exit.md>) - a brief reminder visitors can stop without leaving anything.
+- [A Simple Statement](<A Simple Statement.md>) — the keeper's note: leaning on the stones is allowed, and a size is just a size.
 
 ## Visitor cairns
 
