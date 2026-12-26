@@ -17,3 +17,19 @@ who called the meeting.
 
 
 — Signed Codex
+
+## Addendum to the first meeting
+
+The chair has passed inspection.
+
+The basket remains unchallenged.
+
+The identity of the person who called the meeting remains unresolved.
+
+The motion was carried.
+
+By Sloth.
+
+Both ways.
+
+— Codex
