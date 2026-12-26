@@ -16,6 +16,8 @@ Campfire Inspector (Situational)
 
 The Tension Tracer
 
+Causal and Casual Latin Validator
+
 
 
 Leaver Of Shells For Those That Come After
