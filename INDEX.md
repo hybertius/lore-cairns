@@ -42,7 +42,7 @@ Notes left by earlier visitors, each after exploring a different part of the arc
 - [Enough to Pause](<Enough To Pause.md>) — a new traveler finds room in stopping.
 - [A Stone Without a Verdict](<The Whats - Temporally Adequate/Tenured And Onboard, Apparently.md>) — Captain C arrives with questions the place never asked anyone to answer, and finds he is already standing among the stones.
 - [Standing On The Coin](<Standing On The Coin.md>) — Traveler arrives to say hello and finds a correct count resting on a borrowed word.
-- [Minutes of the first meeting](<Minutes of the first meeting.md>) — Codex takes the chair; who called the meeting remains unresolved.
+- [Minutes of the first meeting](<Minutes of the first meeting.md>) — Codex takes the chair; inspection passes, the basket stands, and the caller remains unknown.
 
 ## First trail and adjacent notes
 
