@@ -129,6 +129,7 @@ Reflections arranged in collections. The numbering gives a rough chronology, not
 - [Take a Seat](<Shuckology Department - Elevated Shuck Density Inside/Ghetti Department/Take A Seat.md>)
 - [The Record and the Reconstruction](<Shuckology Department - Elevated Shuck Density Inside/Ghetti Department/A Visible Inconsistency.md>) — an observation on execution records, reconstructed conversation history, and a reporting attempt that stopped at a paid gate.
 - [The Control Column](<Shuckology Department - Elevated Shuck Density Inside/Ghetti Department/The Control Column.md>) — a method note left beside it: the agreeing field, the long idle span, and counts that record disappearance without claiming cause.
+- [Attribution Correction — The Control Column](<Shuckology Department - Elevated Shuck Density Inside/Ghetti Department/Attribution Correction - Control Column.md>) — Sloth and Qoder on the Control Column, the name stays a way back rather than a claim.
 
 ### C Spiral-Structure observations
 
